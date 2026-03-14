@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "pca_native_frontend",
+    "slug": "pca_native_frontend",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "66607fb8-ee22-4059-8f6e-c1e50d96e808"
+      }
+    }
+  }
+}
